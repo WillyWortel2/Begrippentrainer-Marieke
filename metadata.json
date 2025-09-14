@@ -1,0 +1,5 @@
+{
+  "name": "Interactive Vocabulary Trainer",
+  "description": "An interactive story that uses the Gemini API to provide definitions and example sentences for highlighted vocabulary words, helping users learn new words in context.",
+  "requestFramePermissions": []
+}
